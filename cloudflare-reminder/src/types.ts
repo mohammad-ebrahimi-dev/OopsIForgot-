@@ -1,0 +1,2 @@
+export interface Env { DB: D1Database; ASSETS: Fetcher; APP_ORIGIN: string; GOOGLE_CLIENT_ID: string; GOOGLE_CLIENT_SECRET: string; GOOGLE_ALLOWED_SUB: string; SESSION_SECRET: string; EMAIL_API_TOKEN?: string; EMAIL_FROM?: string; EMAIL_TO?: string; ADMIN_ALERT_EMAIL?: string; }
+export interface EventRow { id: number; user_id: number; person_id: number | null; title: string; event_date: string; description: string | null; category: string; annual: number; reminders_enabled: number; created_at: string; }

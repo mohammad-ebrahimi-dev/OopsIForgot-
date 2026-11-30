@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#faf5e9"><link rel="icon" type="image/svg+xml" href="/logo.svg"><title>آخ یادم رفت | دفترچه مناسبت‌ها</title></head>
+<body><main class="shell">
+  <header class="topbar"><a class="brand" href="/"><img class="brand-icon" src="/logo.svg" alt=""> <span>آخ یادم رفت</span></a><button id="logout" class="logout" type="button" hidden>خروج</button></header>
+  <section id="login" class="login" hidden>
+    <header class="landing-header"><a class="landing-brand" href="/"><img class="brand-icon" src="/logo.svg" alt="">آخ یادم رفت<span>!</span></a><a class="login-link" href="/auth/google" aria-label="ورود با گوگل"><svg class="login-google-icon" aria-hidden="true" viewBox="0 0 48 48"><path fill="#4285f4" d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.6-4 6v5.1h6.6c3.9-3.6 6-8.8 6-14.8z"/><path fill="#34a853" d="M24 44.4c5.6 0 10.2-1.8 13.6-5.1L31 34.2c-1.8 1.2-4.2 2-7 2-5.4 0-10-3.7-11.7-8.6H5.5v5.3A20.5 20.5 0 0 0 24 44.4z"/><path fill="#fbbc05" d="M12.3 27.6a12.3 12.3 0 0 1 0-7.2v-5.3H5.5a20.4 20.4 0 0 0 0 17.8z"/><path fill="#ea4335" d="M24 11.8c3 0 5.7 1 7.8 3l5.9-5.9A19.7 19.7 0 0 0 24 3.6 20.5 20.5 0 0 0 5.5 15.1l6.8 5.3c1.7-5 6.3-8.6 11.7-8.6z"/></svg>ورود با گوگل</a></header>
+    <div class="landing-grid">
+      <div class="landing-copy"><span class="eyebrow">برای آدم‌های مهمِ زندگی‌ات</span><h1 id="landingHeadline">مگه تولدت فردا نبود؟!</h1><p><strong class="occasion-highlight">مناسبت‌هایی مثل روز زن، روز مادر، روز دختر و روز جهانی زن از قبل توی برنامه ثبت شدن و نیازی نیست اون‌ها رو دستی وارد کنی.</strong> مناسبت‌های خاص خودت رو هم می‌تونی به‌راحتی اضافه کنی تا هیچ تاریخ مهمی از قلم نیفته.</p><p id="loginError" class="error" role="alert"></p></div>
+      <div class="hero-visual" aria-label="یک لحظه فراموش‌نشدنی"><div class="hero-photo"></div><div class="hero-phone"></div><div class="hero-note" aria-hidden="true"><span>داستان آشناست؟</span><strong>حواسمون به روزهای مهم زندگیته.</strong></div><div class="hero-notification" aria-hidden="true"><small>ایمیل · آخ یادم رفت!</small><strong>یه مناسبت مهم نزدیکه!</strong><span>هنوز وقت داری یه روز قشنگ بسازی.</span></div><div class="hero-signature" aria-hidden="true">آخ یادم رفت!</div></div>
+    </div>
+  </section>
+  <section id="dashboard" class="dashboard" hidden>
+    <div class="workspace">
+      <section class="panel form-panel" aria-labelledby="formTitle">
+        <h2 id="formTitle">ثبت مناسبت</h2>
+        <form id="eventForm"><input id="eventId" type="hidden">
+          <div class="form-grid"><div class="field"><label for="title">عنوان</label><input id="title" required maxlength="120" autocomplete="off"></div>
+          <fieldset class="field date-field"><legend>تاریخ شمسی</legend><div class="date"><div><label for="year">سال</label><input id="year" type="number" min="1200" max="1600" required></div><div><label for="month">ماه</label><select id="month"></select></div><div><label for="day">روز</label><select id="day"></select></div></div></fieldset></div>
+          <div class="form-grid bottom-row"><div class="field"><label for="description">یادداشت <span>اختیاری</span></label><textarea id="description" rows="1" maxlength="500"></textarea></div><div class="form-controls"><div class="actions"><button class="primary" type="submit">ذخیره</button><button id="cancel" class="secondary" type="button" hidden>لغو</button></div></div></div>
+        </form>
+      </section>
+      <section class="list panel" aria-labelledby="listTitle"><div class="list-header"><h2 id="listTitle">مناسبت‌ها <span id="count" class="count">۰</span></h2></div><div id="notice" class="notice" role="status" aria-live="polite" hidden></div><p id="loading" role="status">در حال بارگذاری...</p><div id="events" class="cards" tabindex="0" aria-label="فهرست مناسبت‌ها"></div><p id="empty" class="empty" hidden>هنوز مناسبتی ثبت نشده است.</p></section>
+    </div>
+  </section>
+</main><script type="module" src="/src.ts"></script></body></html>

@@ -1,6 +1,7 @@
 **/bin/
 **/obj/
 .env
+src/OopsIForgot.Web/appsettings.json
 *.sqlite
 *.sqlite-shm
 *.sqlite-wal

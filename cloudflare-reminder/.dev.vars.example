@@ -1,0 +1,6 @@
+GOOGLE_CLIENT_ID=replace-me
+GOOGLE_CLIENT_SECRET=replace-me
+GOOGLE_ALLOWED_SUB=replace-with-google-account-subject
+SESSION_SECRET=replace-with-at-least-32-random-characters
+EMAIL_API_TOKEN=
+ADMIN_ALERT_EMAIL=
